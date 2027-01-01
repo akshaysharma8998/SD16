@@ -1,0 +1,59 @@
+* Architectural differential switched-capacitor reference.
+* Finite-gain controlled sources and ideal switches are explicit substitutes.
+* SI units. No PDK scale factor. This is NOT a transistor or extraction deck.
+.model swmod sw(ron=5 roff=1e13 vt=1.65 vh=0.1)
+.subckt integrator inp inm refp refm op om s t cm params: ratio=0.5
+* Precharge sampling plates, then transfer the difference onto 1 pF feedback.
+Ss1 p1 inp s 0 swmod
+Ss2 p2 inm s 0 swmod
+Ss3 m1 cm s 0 swmod
+Ss4 m2 cm s 0 swmod
+St1 p1 refp t 0 swmod
+St2 p2 refm t 0 swmod
+St3 m1 vp t 0 swmod
+St4 m2 vm t 0 swmod
+C1 p1 m1 {ratio*1p}
+C2 p2 m2 {ratio*1p}
+Cfp op vp 1p
+Cfm om vm 1p
+Rgp vp cm 1G
+Rgm vm cm 1G
+Cp1 p1 cm 2f
+Cp2 p2 cm 2f
+Cm1 m1 cm 2f
+Cm2 m2 cm 2f
+Ep op cm cm vp 10000
+Em om cm cm vm 10000
+.ends integrator
+
+.subckt adc_dsm3_diff_3v3 ip im s t cm bs
+X1 ip im dp dm p1 m1 s t cm integrator ratio=0.5
+X2 p1 m1 cm cm p2 m2 s t cm integrator ratio=0.45
+X3 p2 m2 cm cm p3 m3 s t cm integrator ratio=0.35
+Bsum sum 0 v=(v(ip,im)+1.5*v(p1,m1)+1.25*v(p2,m2)+0.9*v(p3,m3))/1.2
+Ssample sum hold s 0 swmod
+Chold hold 0 100f
+Rhold hold 0 1G
+Bq bs 0 v=(v(hold)>0.33) ? 1 : ((v(hold)< -0.33) ? -1 : 0)
+Bdp dp cm v=0.6*v(bs)
+Bdm dm cm v=-0.6*v(bs)
+.ends adc_dsm3_diff_3v3
+
+Vcm cm 0 1.65
+Vs s 0 pulse(0 3.3 0.1n 25p 25p 2.50n 6.25n)
+Vt t 0 pulse(0 3.3 3.225n 25p 25p 2.50n 6.25n)
+Vip ip cm sin(0 0.3 1.25meg 0 0 90)
+Vim im cm sin(0 0.3 1.25meg 0 0 270)
+Xadc ip im s t cm bs adc_dsm3_diff_3v3
+.ic v(xadc.x1.vp)=1.65 v(xadc.x1.vm)=1.65 v(xadc.x2.vp)=1.65
++ v(xadc.x2.vm)=1.65 v(xadc.x3.vp)=1.65 v(xadc.x3.vm)=1.65
+.ic v(xadc.p1)=1.65 v(xadc.m1)=1.65 v(xadc.p2)=1.65
++ v(xadc.m2)=1.65 v(xadc.p3)=1.65 v(xadc.m3)=1.65
+.options method=gear reltol=1e-5
+.control
+tran 50p 1.6u
+set wr_singlescale
+wrdata adc.dat v(ip,im) v(bs) v(s) v(t) v(xadc.p1,xadc.m1) v(xadc.p2,xadc.m2) v(xadc.p3,xadc.m3)
+quit
+.endc
+.end

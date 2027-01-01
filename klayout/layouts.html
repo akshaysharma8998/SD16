@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKY130A · Layout review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090c13;color:#e0eafa;font:15px system-ui;display:grid;height:100dvh;grid-template-rows:auto 1fr auto}
+header,footer,nav,.buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer{padding:14px 3vw;justify-content:space-between;background:#111621}
+header{border-bottom:1px solid #253246}footer{border-top:1px solid #253246}
+b{letter-spacing:.03em}small{color:#ffbc77;margin-left:10px}button,a{cursor:pointer;font:inherit;border:1px solid #344158;color:inherit;border-radius:6px;padding:7px 12px;background:transparent;text-decoration:none}
+button:hover,a:hover{border-color:#76dbc7}button[aria-pressed=true]{color:#96fbe5;border-color:#55c4ae;background:#122f31}
+main{position:relative;overflow:hidden;touch-action:none;min-height:0;cursor:grab}main:active{cursor:grabbing}
+img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}
+p{margin:0;color:#b3c3d7;line-height:1.45;max-width:62em}output{min-width:4em;text-align:center}
+@media(max-width:800px){body{font-size:12px}button,a{padding:5px 7px}header,footer{padding:8px}nav{gap:4px}}
+</style>
+<header><div><b>SKY130A &nbsp; / &nbsp; SD16 PRO</b><small>Engineering study</small></div>
+<nav aria-label="Layout"><button>1 &nbsp; Floorplan</button><button>2 &nbsp; Metal stack</button><button>3 &nbsp; Digital</button><button>4 &nbsp; Analog</button></nav></header>
+<main><img alt="Layout" draggable="false"></main>
+<footer><p aria-live="polite"></p><div class="buttons"><button id="minus" aria-label="Zoom out">−</button><output>100%</output><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button><a download>Save PNG</a></div></footer>
+<script>
+const names=['01_floorplan','02_stack','03_digital','04_analog'];
+const notes=['Floorplan study. The digital core is routed. The grey lines reserve space for guard rings. The blocks have no top-level wiring.',
+'Oblique projection of GDS layers. Vertical spacing and thickness are exaggerated. The top is unrouted.',
+'Digital core at 1.8 V. Layout DRC and LVS passed. Timing remains open at 160 MHz.',
+'From top to bottom, two comparators, three amplifier cores and a differential DAC. Each block has its own internal routing.'];
+const el=s=>document.querySelector(s), canvas=el('main'), img=el('img'), tabs=[...document.querySelectorAll('nav button')];
+let index=0,z=1,x=0,y=0,drag=null;
+function draw(){
+ const w=canvas.clientWidth,h=canvas.clientHeight;
+ x=Math.min(w*(z-1)/2,Math.max(-w*(z-1)/2,x));y=Math.min(h*(z-1)/2,Math.max(-h*(z-1)/2,y));
+ img.style.transform='translate('+x+'px,'+y+'px) scale('+z+')';el('output').value=Math.round(z*100)+'%';
+}
+function fit(){z=1;x=y=0;draw()}
+function show(n){
+ index=(n+4)%4;tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+ img.src=el('a').href='figures/view_'+names[index]+'.png';img.alt=el('p').textContent=notes[index];fit();
+}
+function zoom(m,a=0,b=0){const next=Math.min(12,Math.max(1,z*m));x=a+(x-a)*next/z;y=b+(y-b)*next/z;z=next;draw()}
+tabs.forEach((b,i)=>b.onclick=()=>show(i));el('#minus').onclick=()=>zoom(1/1.5);el('#plus').onclick=()=>zoom(1.5);el('#fit').onclick=fit;
+canvas.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.2:1/1.2,e.offsetX-canvas.clientWidth/2,e.offsetY-canvas.clientHeight/2)};
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX-x,e.clientY-y]};
+canvas.onpointermove=e=>{if(drag){x=e.clientX-drag[0];y=e.clientY-drag[1];draw()}};
+canvas.onlostpointercapture=()=>drag=null;canvas.ondblclick=()=>z>1?fit():zoom(2);
+window.onkeydown=e=>{if(/^[1-4]$/.test(e.key))show(+e.key-1);if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1);if(e.key==='Escape')fit()};
+window.onresize=fit;show(location.hash==='#stack'?1:0);
+</script></html>

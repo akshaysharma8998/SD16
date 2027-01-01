@@ -1,0 +1,27 @@
+** sch_path: /foss/designs/work/sd16_upgrade/build/xschem/boot_sw33.sch
+**.subckt boot_sw33 in out clk clkb vp vn
+*.iopin in
+*.iopin out
+*.iopin clk
+*.iopin clkb
+*.iopin vp
+*.iopin vn
+XCcboot ctop cbot sky130_fd_pr__cap_mim_m3_1 W=12 L=12 MF=1
+XMchg vp ngate ctop ctop sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=6 nf=1 ad=1.74 as=1.74 pd=12.58 ps=12.58 nrd=0.0483333333333333
++ nrs=0.0483333333333333 sa=0 sb=0 sd=0 mult=1
+XMdis cbot clkb vn vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=6 nf=1 ad=1.74 as=1.74 pd=12.58 ps=12.58 nrd=0.0483333333333333
++ nrs=0.0483333333333333 sa=0 sb=0 sd=0 mult=1
+XMoff ngate clkb vn vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=6 nf=1 ad=1.74 as=1.74 pd=12.58 ps=12.58 nrd=0.0483333333333333
++ nrs=0.0483333333333333 sa=0 sb=0 sd=0 mult=1
+XMbot in ngate cbot vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=8 nf=1 ad=2.32 as=2.32 pd=16.58 ps=16.58 nrd=0.03625 nrs=0.03625 sa=0
++ sb=0 sd=0 mult=1
+XMpass ngate gpass ctop ctop sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=8 nf=1 ad=2.32 as=2.32 pd=16.58 ps=16.58 nrd=0.03625 nrs=0.03625
++ sa=0 sb=0 sd=0 mult=1
+XMgdn gpass clk vn vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0 sb=0
++ sd=0 mult=1
+XMgup gpass ngate ctop ctop sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0
++ sb=0 sd=0 mult=1
+XMsw in ngate out vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=24 nf=2 ad=3.48 as=6.96 pd=24.58 ps=49.16 nrd=0.0120833333333333
++ nrs=0.0120833333333333 sa=0 sb=0 sd=0 mult=1
+**.ends
+.end

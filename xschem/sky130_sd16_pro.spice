@@ -1,0 +1,75 @@
+** sch_path: /foss/designs/work/sd16_upgrade/build/xschem/sky130_sd16_pro.sch
+**.subckt sky130_sd16_pro vssd vccd adc_pcm_out[0] adc_pcm_out[10] adc_pcm_out[11] adc_pcm_out[12] adc_pcm_out[13] adc_pcm_out[14]
+*+ adc_pcm_out[15] adc_pcm_out[1] adc_pcm_out[2] adc_pcm_out[3] adc_pcm_out[4] adc_pcm_out[5] adc_pcm_out[6] adc_pcm_out[7] adc_pcm_out[8]
+*+ adc_pcm_out[9] adc_pcm_valid clk dac_pcm_in[0] dac_pcm_in[10] dac_pcm_in[11] dac_pcm_in[12] dac_pcm_in[13] dac_pcm_in[14] dac_pcm_in[15]
+*+ dac_pcm_in[1] dac_pcm_in[2] dac_pcm_in[3] dac_pcm_in[4] dac_pcm_in[5] dac_pcm_in[6] dac_pcm_in[7] dac_pcm_in[8] dac_pcm_in[9] dac_pcm_valid
+*+ rst_n spi_cs_n spi_miso spi_miso_oe spi_mosi spi_sclk vinp vinn refp refm vc bp bpc bnc gp gn tail bcm op om vdda vssa
+*.iopin vssd
+*.iopin vccd
+*.iopin adc_pcm_out[0]
+*.iopin adc_pcm_out[10]
+*.iopin adc_pcm_out[11]
+*.iopin adc_pcm_out[12]
+*.iopin adc_pcm_out[13]
+*.iopin adc_pcm_out[14]
+*.iopin adc_pcm_out[15]
+*.iopin adc_pcm_out[1]
+*.iopin adc_pcm_out[2]
+*.iopin adc_pcm_out[3]
+*.iopin adc_pcm_out[4]
+*.iopin adc_pcm_out[5]
+*.iopin adc_pcm_out[6]
+*.iopin adc_pcm_out[7]
+*.iopin adc_pcm_out[8]
+*.iopin adc_pcm_out[9]
+*.iopin adc_pcm_valid
+*.iopin clk
+*.iopin dac_pcm_in[0]
+*.iopin dac_pcm_in[10]
+*.iopin dac_pcm_in[11]
+*.iopin dac_pcm_in[12]
+*.iopin dac_pcm_in[13]
+*.iopin dac_pcm_in[14]
+*.iopin dac_pcm_in[15]
+*.iopin dac_pcm_in[1]
+*.iopin dac_pcm_in[2]
+*.iopin dac_pcm_in[3]
+*.iopin dac_pcm_in[4]
+*.iopin dac_pcm_in[5]
+*.iopin dac_pcm_in[6]
+*.iopin dac_pcm_in[7]
+*.iopin dac_pcm_in[8]
+*.iopin dac_pcm_in[9]
+*.iopin dac_pcm_valid
+*.iopin rst_n
+*.iopin spi_cs_n
+*.iopin spi_miso
+*.iopin spi_miso_oe
+*.iopin spi_mosi
+*.iopin spi_sclk
+*.iopin vinp
+*.iopin vinn
+*.iopin refp
+*.iopin refm
+*.iopin vc
+*.iopin bp
+*.iopin bpc
+*.iopin bnc
+*.iopin gp
+*.iopin gn
+*.iopin tail
+*.iopin bcm
+*.iopin op
+*.iopin om
+*.iopin vdda
+*.iopin vssa
+XD vssd vccd adc_pcm_out[0] adc_pcm_out[10] adc_pcm_out[11] adc_pcm_out[12] adc_pcm_out[13] adc_pcm_out[14] adc_pcm_out[15]
++ adc_pcm_out[1] adc_pcm_out[2] adc_pcm_out[3] adc_pcm_out[4] adc_pcm_out[5] adc_pcm_out[6] adc_pcm_out[7] adc_pcm_out[8] adc_pcm_out[9]
++ adc_pcm_valid adc_sym_in[0] adc_sym_in[1] clk dac_pcm_in[0] dac_pcm_in[10] dac_pcm_in[11] dac_pcm_in[12] dac_pcm_in[13] dac_pcm_in[14]
++ dac_pcm_in[15] dac_pcm_in[1] dac_pcm_in[2] dac_pcm_in[3] dac_pcm_in[4] dac_pcm_in[5] dac_pcm_in[6] dac_pcm_in[7] dac_pcm_in[8] dac_pcm_in[9]
++ dac_pcm_valid dac_sym_out[0] dac_sym_out[1] dac_sym_valid pd_adc pd_dac rst_n rtz_en spi_cs_n spi_miso spi_miso_oe spi_mosi spi_sclk
++ sd16_pro_dig_top
+XA clk rst_n pd_adc pd_dac rtz_en dac_sym_out[0] dac_sym_out[1] dac_sym_valid adc_sym_in[0] adc_sym_in[1] vccd vinp vinn refp refm
++ vc bp bpc bnc gp gn tail bcm op om vdda vssa sd16_analog
+**.ends
+.end

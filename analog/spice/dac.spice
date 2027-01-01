@@ -1,0 +1,24 @@
+* 160 MHz clock. Non-overlap around RTZ transitions is provided by the bench.
+.lib @PDK@/libs.tech/ngspice/sky130.lib.spice @CORNER@
+.include cells.spice
+.temp @TEMP@
+Vdd vp 0 @VDD@
+Vcm vc 0 @VCM@
+Vp a 0 pulse(0 1.8 1n 80p 80p 2.92n 12.5n)
+Vpb ab 0 pulse(1.8 0 1n 80p 80p 2.92n 12.5n)
+Vn b 0 pulse(0 1.8 7.25n 80p 80p 2.92n 12.5n)
+Vnb bb 0 pulse(1.8 0 7.25n 80p 80p 2.92n 12.5n)
+Vz c 0 pulse(1.8 0 0.9n 80p 80p 3.12n 6.25n)
+Vzb cb 0 pulse(0 1.8 0.9n 80p 80p 3.12n 6.25n)
+Xp a ab p pb vp 0 ls_lv2hv
+Xn b bb n nb vp 0 ls_lv2hv
+Xz c cb z zb vp 0 ls_lv2hv
+Xd p pb n nb z zb vc op om vp 0 dac_rtz_diff_3v3
+.control
+set noaskquit
+tran 25p 150n
+set wr_singlescale
+wrdata dac.dat v(op) v(om) v(p) v(n) v(z) i(vdd)
+quit
+.endc
+.end

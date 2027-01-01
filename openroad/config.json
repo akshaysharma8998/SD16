@@ -1,0 +1,36 @@
+{
+  "DESIGN_NAME": "sd16_pro_dig_top",
+  "VERILOG_FILES": [
+    "dir::rtl/*.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 6.25,
+  "FP_CORE_UTIL": 33,
+  "PL_TARGET_DENSITY_PCT": 42,
+  "PDN_MULTILAYER": true,
+  "MAX_FANOUT_CONSTRAINT": 10,
+  "PL_RESIZER_SETUP_REPAIR_TNS_PCT": 50,
+  "RSZ_CORNERS": [
+    "max_ss_100C_1v60",
+    "min_ff_n40C_1v95",
+    "nom_tt_025C_1v80"
+  ],
+  "SYNTH_MUL_BOOTH": false,
+  "RT_MAX_LAYER": "met4",
+  "RUN_HEURISTIC_DIODE_INSERTION": false,
+  "SYNTH_SHARE_RESOURCES": false,
+  "SYNTH_STRATEGY": "DELAY 1",
+  "SYNTH_ARITH_TREE": false,
+  "SYNTH_ABC_BUFFERING": true,
+  "RUN_POST_GRT_DESIGN_REPAIR": true,
+  "GRT_RESIZER_SETUP_REPAIR_TNS_PCT": 10,
+  "PNR_SDC_FILE": "dir::openroad/constraints.sdc",
+  "SIGNOFF_SDC_FILE": "dir::openroad/constraints.sdc",
+  "SYNTH_CORNER": "nom_ss_100C_1v60",
+  "MAX_TRANSITION_CONSTRAINT": 0.55,
+  "RUN_POST_GRT_RESIZER_TIMING": true,
+  "DESIGN_REPAIR_MAX_WIRE_LENGTH": 140,
+  "PL_RESIZER_FIX_HOLD_FIRST": true,
+  "PL_RESIZER_ALLOW_SETUP_VIOS": true,
+  "GRT_RESIZER_ALLOW_SETUP_VIOS": true
+}

@@ -1,0 +1,14 @@
+# Build & simulation artifacts
+build/
+runs/
+report/
+__pycache__/
+*.pyc
+*.pyo
+*.vvp
+*.vcd
+*.fst
+*.raw
+*.log
+.DS_Store
+Thumbs.db

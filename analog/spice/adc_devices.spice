@@ -1,0 +1,75 @@
+* Transistor experiment for the SC ADC. Ideal summing, reference drivers,
+* clocks, reset switches and common-mode servo are explicit bench elements.
+.lib @PDK@/libs.tech/ngspice/sky130.lib.spice tt
+.include cells.spice
+.temp 25
+.model reset_sw sw(ron=10 roff=1e14 vt=1.65 vh=0.1)
+.global vdd cm samp sampb xfer xferb rst bp bpc bnc gp gn tail
+
+* Scale switch width with the sampling capacitors to limit injection.
+.subckt sample_tg a b on off vp vn
+Xn a on b vn sky130_fd_pr__nfet_g5v0d10v5 w=3 l=0.5
+Xp a off b vp sky130_fd_pr__pfet_g5v0d10v5 w=6 l=0.5
+.ends sample_tg
+
+.subckt scbranch ip im rp rm op om params: k=0.5
+Xs1 p1 ip samp sampb vdd 0 sample_tg
+Xs2 p2 im samp sampb vdd 0 sample_tg
+Xs3 m1 cm samp sampb vdd 0 sample_tg
+Xs4 m2 cm samp sampb vdd 0 sample_tg
+Xt1 p1 rp xfer xferb vdd 0 sample_tg
+Xt2 p2 rm xfer xferb vdd 0 sample_tg
+Xt3 m1 vp xfer xferb vdd 0 sample_tg
+Xt4 m2 vm xfer xferb vdd 0 sample_tg
+C1 p1 m1 {k*300f}
+C2 p2 m2 {k*300f}
+Cfp op vp 300f
+Cfm om vm 300f
+Srp op vp rst 0 reset_sw
+Srm om vm rst 0 reset_sw
+Rgp vp cm 1G
+Rgm vm cm 1G
+Bcm bn 0 v=1.05+1.1*tanh(10*((v(op)+v(om))/2-v(cm)))
+Xa vm vp op om bp bpc bn bnc gp gn tail vdd 0 ota_fc2
+.ends scbranch
+
+Vdd vdd 0 3.3
+Vcm cm 0 1.65
+Ip bp 0 190u
+Xbp bp bp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=100 nf=5 l=1
+It vdd tail 200u
+Xbt tail tail 0 0 sky130_fd_pr__nfet_g5v0d10v5 w=30 nf=2 l=1
+Vnc bnc 0 1.70
+Vpc vdd bpc 1.85
+Vpx gp bpc -0.44
+Vnx gn bnc 0.44
+Vrst rst 0 pwl(0 3.3 10n 3.3 10.1n 0)
+Vs samp 0 pulse(0 3.3 12.6n 40p 40p 2.50n 6.25n)
+Vt xfer 0 pulse(0 3.3 15.725n 40p 40p 2.50n 6.25n)
+Es sampb vdd samp 0 -1
+Et xferb vdd xfer 0 -1
+Ve eval 0 pulse(0 3.3 13.85n 40p 40p 3.0n 6.25n)
+Vip ip cm sin(0 0.3 2.5meg 12.5n 0 90)
+Vim im cm sin(0 0.3 2.5meg 12.5n 0 270)
+X1 ip im dp dm p1 m1 scbranch k=0.5
+X2 p1 m1 cm cm p2 m2 scbranch k=0.45
+X3 p2 m2 cm cm p3 m3 scbranch k=0.35
+Bsum sum 0 v=v(ip,im)+1.5*v(p1,m1)+1.25*v(p2,m2)+0.9*v(p3,m3)
+* Differential comparator inputs with constant common mode.
+Bhp hp cm v=0.5*min(1.2,max(-1.2,v(sum)-0.396))
+Bhm hm cm v=-v(hp,cm)
+Blp lp cm v=0.5*min(1.2,max(-1.2,-v(sum)-0.396))
+Blm lm cm v=-v(lp,cm)
+Xh hp hm eval hi hib vdd 0 sense33
+Xl lp lm eval lo lob vdd 0 sense33
+Bdp dp cm v=0.6*v(hi,lo)/3.3
+Bdm dm cm v=-0.6*v(hi,lo)/3.3
+.options method=gear reltol=1e-4
+.control
+set noaskquit
+tran 65p 412.5n
+set wr_singlescale
+wrdata loop.dat v(ip,im) v(hi) v(lo) v(p1,m1) v(p2,m2) v(p3,m3) v(sum) i(vdd)
+quit
+.endc
+.end

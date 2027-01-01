@@ -1,0 +1,33 @@
+* Differential small-signal test. Ideal common-mode control for characterization.
+.lib @PDK@/libs.tech/ngspice/sky130.lib.spice @CORNER@
+.include cells.spice
+.temp @TEMP@
+.option seed=@SEED@
+Vdd vp 0 @VDD@
+Vcm vc 0 @VCM@
+Vip ip vc 0 ac 0.5
+Vim im vc 0 ac 0.5 180
+* Diode-connected replicas generate nominal gate biases.
+Ip bp 0 300u
+Xbp bp bp vp vp sky130_fd_pr__pfet_g5v0d10v5 w=100 nf=5 l=1
+It vp tail 200u
+Xbt tail tail 0 0 sky130_fd_pr__nfet_g5v0d10v5 w=30 nf=2 l=1
+Vnc bnc 0 @VNC@
+Vpc vp bpc @VPC@
+Bcm bn 0 v=1.05+1.1*tanh(10*((v(op)+v(om))/2-v(vc)))
+Xd ip im op om bp bpc bn bnc tail vp 0 ota_fc win=@WIN@ lcas=@LCAS@
+Clp op 0 300f
+Clm om 0 300f
+.control
+set noaskquit
+op
+print v(op) v(om) v(bn) v(bp) v(tail) v(xd.np) v(xd.nn1) v(xd.nt) i(vdd)
+ac dec 40 10 50G
+let av = v(op)-v(om)
+let gain = db(av)
+let phase = 180/pi*cph(av)
+set wr_singlescale
+wrdata ota.dat gain phase
+quit
+.endc
+.end

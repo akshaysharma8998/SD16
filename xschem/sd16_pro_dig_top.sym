@@ -1,0 +1,165 @@
+v {xschem version=3.4.7 file_version=1.2}
+G {}
+V {}
+S {}
+E {}
+K {type=primitive format="@name @pinlist sd16_pro_dig_top" template="name=XD"}
+L 4 -240 -610 240 -610 {}
+L 4 -240 610 240 610 {}
+L 4 -240 -610 -240 610 {}
+L 4 240 -610 240 610 {}
+T {Digital core} -165 -570 0 0 0.67 0.67 {layer=4}
+T {1.8 V   /   CIC + FIR + CIFF3} -165 -510 0 0 0.32 0.32 {layer=7}
+B 5 -262.5 -462.5 -257.5 -457.5 {name=VGND dir=inout}
+L 4 -260 -460 -240 -460 {}
+T {VGND} -230 -467 0 0 0.23 0.23 {layer=7}
+B 5 257.5 467.5 262.5 472.5 {name=VPWR dir=inout}
+L 4 260 470 240 470 {}
+T {VPWR} 230 463 0 1 0.23 0.23 {layer=7}
+B 5 -262.5 -436.5 -257.5 -431.5 {name=adc_pcm_out[0] dir=inout}
+L 4 -260 -434 -240 -434 {}
+T {adc_pcm_out[0]} -230 -441 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -176.5 -257.5 -171.5 {name=adc_pcm_out[10] dir=inout}
+L 4 -260 -174 -240 -174 {}
+T {adc_pcm_out[10]} -230 -181 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -150.5 -257.5 -145.5 {name=adc_pcm_out[11] dir=inout}
+L 4 -260 -148 -240 -148 {}
+T {adc_pcm_out[11]} -230 -155 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -124.5 -257.5 -119.5 {name=adc_pcm_out[12] dir=inout}
+L 4 -260 -122 -240 -122 {}
+T {adc_pcm_out[12]} -230 -129 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -98.5 -257.5 -93.5 {name=adc_pcm_out[13] dir=inout}
+L 4 -260 -96 -240 -96 {}
+T {adc_pcm_out[13]} -230 -103 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -72.5 -257.5 -67.5 {name=adc_pcm_out[14] dir=inout}
+L 4 -260 -70 -240 -70 {}
+T {adc_pcm_out[14]} -230 -77 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -46.5 -257.5 -41.5 {name=adc_pcm_out[15] dir=inout}
+L 4 -260 -44 -240 -44 {}
+T {adc_pcm_out[15]} -230 -51 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -410.5 -257.5 -405.5 {name=adc_pcm_out[1] dir=inout}
+L 4 -260 -408 -240 -408 {}
+T {adc_pcm_out[1]} -230 -415 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -384.5 -257.5 -379.5 {name=adc_pcm_out[2] dir=inout}
+L 4 -260 -382 -240 -382 {}
+T {adc_pcm_out[2]} -230 -389 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -358.5 -257.5 -353.5 {name=adc_pcm_out[3] dir=inout}
+L 4 -260 -356 -240 -356 {}
+T {adc_pcm_out[3]} -230 -363 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -332.5 -257.5 -327.5 {name=adc_pcm_out[4] dir=inout}
+L 4 -260 -330 -240 -330 {}
+T {adc_pcm_out[4]} -230 -337 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -306.5 -257.5 -301.5 {name=adc_pcm_out[5] dir=inout}
+L 4 -260 -304 -240 -304 {}
+T {adc_pcm_out[5]} -230 -311 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -280.5 -257.5 -275.5 {name=adc_pcm_out[6] dir=inout}
+L 4 -260 -278 -240 -278 {}
+T {adc_pcm_out[6]} -230 -285 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -254.5 -257.5 -249.5 {name=adc_pcm_out[7] dir=inout}
+L 4 -260 -252 -240 -252 {}
+T {adc_pcm_out[7]} -230 -259 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -228.5 -257.5 -223.5 {name=adc_pcm_out[8] dir=inout}
+L 4 -260 -226 -240 -226 {}
+T {adc_pcm_out[8]} -230 -233 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -202.5 -257.5 -197.5 {name=adc_pcm_out[9] dir=inout}
+L 4 -260 -200 -240 -200 {}
+T {adc_pcm_out[9]} -230 -207 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 -20.5 -257.5 -15.5 {name=adc_pcm_valid dir=inout}
+L 4 -260 -18 -240 -18 {}
+T {adc_pcm_valid} -230 -25 0 0 0.23 0.23 {layer=7}
+B 5 257.5 307.5 262.5 312.5 {name=adc_sym_in[0] dir=inout}
+L 4 260 310 240 310 {}
+T {adc_sym_in[0]} 230 303 0 1 0.23 0.23 {layer=7}
+B 5 257.5 387.5 262.5 392.5 {name=adc_sym_in[1] dir=inout}
+L 4 260 390 240 390 {}
+T {adc_sym_in[1]} 230 383 0 1 0.23 0.23 {layer=7}
+B 5 257.5 -332.5 262.5 -327.5 {name=clk dir=inout}
+L 4 260 -330 240 -330 {}
+T {clk} 230 -337 0 1 0.23 0.23 {layer=7}
+B 5 -262.5 5.5 -257.5 10.5 {name=dac_pcm_in[0] dir=inout}
+L 4 -260 8 -240 8 {}
+T {dac_pcm_in[0]} -230 1 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 265.5 -257.5 270.5 {name=dac_pcm_in[10] dir=inout}
+L 4 -260 268 -240 268 {}
+T {dac_pcm_in[10]} -230 261 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 291.5 -257.5 296.5 {name=dac_pcm_in[11] dir=inout}
+L 4 -260 294 -240 294 {}
+T {dac_pcm_in[11]} -230 287 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 317.5 -257.5 322.5 {name=dac_pcm_in[12] dir=inout}
+L 4 -260 320 -240 320 {}
+T {dac_pcm_in[12]} -230 313 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 343.5 -257.5 348.5 {name=dac_pcm_in[13] dir=inout}
+L 4 -260 346 -240 346 {}
+T {dac_pcm_in[13]} -230 339 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 369.5 -257.5 374.5 {name=dac_pcm_in[14] dir=inout}
+L 4 -260 372 -240 372 {}
+T {dac_pcm_in[14]} -230 365 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 395.5 -257.5 400.5 {name=dac_pcm_in[15] dir=inout}
+L 4 -260 398 -240 398 {}
+T {dac_pcm_in[15]} -230 391 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 31.5 -257.5 36.5 {name=dac_pcm_in[1] dir=inout}
+L 4 -260 34 -240 34 {}
+T {dac_pcm_in[1]} -230 27 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 57.5 -257.5 62.5 {name=dac_pcm_in[2] dir=inout}
+L 4 -260 60 -240 60 {}
+T {dac_pcm_in[2]} -230 53 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 83.5 -257.5 88.5 {name=dac_pcm_in[3] dir=inout}
+L 4 -260 86 -240 86 {}
+T {dac_pcm_in[3]} -230 79 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 109.5 -257.5 114.5 {name=dac_pcm_in[4] dir=inout}
+L 4 -260 112 -240 112 {}
+T {dac_pcm_in[4]} -230 105 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 135.5 -257.5 140.5 {name=dac_pcm_in[5] dir=inout}
+L 4 -260 138 -240 138 {}
+T {dac_pcm_in[5]} -230 131 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 161.5 -257.5 166.5 {name=dac_pcm_in[6] dir=inout}
+L 4 -260 164 -240 164 {}
+T {dac_pcm_in[6]} -230 157 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 187.5 -257.5 192.5 {name=dac_pcm_in[7] dir=inout}
+L 4 -260 190 -240 190 {}
+T {dac_pcm_in[7]} -230 183 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 213.5 -257.5 218.5 {name=dac_pcm_in[8] dir=inout}
+L 4 -260 216 -240 216 {}
+T {dac_pcm_in[8]} -230 209 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 239.5 -257.5 244.5 {name=dac_pcm_in[9] dir=inout}
+L 4 -260 242 -240 242 {}
+T {dac_pcm_in[9]} -230 235 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 421.5 -257.5 426.5 {name=dac_pcm_valid dir=inout}
+L 4 -260 424 -240 424 {}
+T {dac_pcm_valid} -230 417 0 0 0.23 0.23 {layer=7}
+B 5 257.5 67.5 262.5 72.5 {name=dac_sym_out[0] dir=inout}
+L 4 260 70 240 70 {}
+T {dac_sym_out[0]} 230 63 0 1 0.23 0.23 {layer=7}
+B 5 257.5 147.5 262.5 152.5 {name=dac_sym_out[1] dir=inout}
+L 4 260 150 240 150 {}
+T {dac_sym_out[1]} 230 143 0 1 0.23 0.23 {layer=7}
+B 5 257.5 227.5 262.5 232.5 {name=dac_sym_valid dir=inout}
+L 4 260 230 240 230 {}
+T {dac_sym_valid} 230 223 0 1 0.23 0.23 {layer=7}
+B 5 257.5 -172.5 262.5 -167.5 {name=pd_adc dir=inout}
+L 4 260 -170 240 -170 {}
+T {pd_adc} 230 -177 0 1 0.23 0.23 {layer=7}
+B 5 257.5 -92.5 262.5 -87.5 {name=pd_dac dir=inout}
+L 4 260 -90 240 -90 {}
+T {pd_dac} 230 -97 0 1 0.23 0.23 {layer=7}
+B 5 257.5 -252.5 262.5 -247.5 {name=rst_n dir=inout}
+L 4 260 -250 240 -250 {}
+T {rst_n} 230 -257 0 1 0.23 0.23 {layer=7}
+B 5 257.5 -12.5 262.5 -7.5 {name=rtz_en dir=inout}
+L 4 260 -10 240 -10 {}
+T {rtz_en} 230 -17 0 1 0.23 0.23 {layer=7}
+B 5 -262.5 447.5 -257.5 452.5 {name=spi_cs_n dir=inout}
+L 4 -260 450 -240 450 {}
+T {spi_cs_n} -230 443 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 473.5 -257.5 478.5 {name=spi_miso dir=inout}
+L 4 -260 476 -240 476 {}
+T {spi_miso} -230 469 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 499.5 -257.5 504.5 {name=spi_miso_oe dir=inout}
+L 4 -260 502 -240 502 {}
+T {spi_miso_oe} -230 495 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 525.5 -257.5 530.5 {name=spi_mosi dir=inout}
+L 4 -260 528 -240 528 {}
+T {spi_mosi} -230 521 0 0 0.23 0.23 {layer=7}
+B 5 -262.5 551.5 -257.5 556.5 {name=spi_sclk dir=inout}
+L 4 -260 554 -240 554 {}
+T {spi_sclk} -230 547 0 0 0.23 0.23 {layer=7}

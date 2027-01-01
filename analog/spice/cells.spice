@@ -1,0 +1,175 @@
+* SKY130A differential building blocks. MOS dimensions are in micrometres.
+.subckt inv33 a y vp vn
+Xp y a vp vp sky130_fd_pr__pfet_g5v0d10v5 w=6 l=0.5
+Xn y a vn vn sky130_fd_pr__nfet_g5v0d10v5 w=3 l=0.5
+.ends inv33
+
+.subckt tg33 a b on off vp vn
+Xn a on b vn sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5
+Xp a off b vp sky130_fd_pr__pfet_g5v0d10v5 w=24 l=0.5
+.ends tg33
+
+* Cross-coupled level shifter with complementary 1.8 V inputs.
+.subckt ls_lv2hv din dinb y yb vp vn
+Xp1 y yb vp vp sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.6
+Xp2 yb y vp vp sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.6
+Xn1 yb din vn vn sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5
+Xn2 y dinb vn vn sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5
+.ends ls_lv2hv
+
+* Higher drive for the extracted differential RTZ gate load.
+.subckt ls_rtz din dinb y yb vp vn
+Xp1 y yb vp vp sky130_fd_pr__pfet_g5v0d10v5 w=3 l=0.5
+Xp2 yb y vp vp sky130_fd_pr__pfet_g5v0d10v5 w=3 l=0.5
+Xn1 yb din vn vn sky130_fd_pr__nfet_g5v0d10v5 w=20 l=0.5
+Xn2 y dinb vn vn sky130_fd_pr__nfet_g5v0d10v5 w=20 l=0.5
+.ends ls_rtz
+
+* Fully differential folded cascode. The bench supplies bias and CMFB voltages.
+.subckt ota_fc ip im op om bp bpc bn bnc tail vp vn params: win=40 lcas=1.0
+Xt nt tail vn vn sky130_fd_pr__nfet_g5v0d10v5 w=30 nf=2 l=1
+Xin1 np ip nt vn sky130_fd_pr__nfet_g5v0d10v5 w={win} nf=4 l=0.5
+Xin2 nm im nt vn sky130_fd_pr__nfet_g5v0d10v5 w={win} nf=4 l=0.5
+Xps1 np bp vp vp sky130_fd_pr__pfet_g5v0d10v5 w=100 nf=5 l=1
+Xps2 nm bp vp vp sky130_fd_pr__pfet_g5v0d10v5 w=100 nf=5 l=1
+Xpc1 om bpc np vp sky130_fd_pr__pfet_g5v0d10v5 w=80 nf=4 l={lcas}
+Xpc2 op bpc nm vp sky130_fd_pr__pfet_g5v0d10v5 w=80 nf=4 l={lcas}
+Xnc1 om bnc nn1 vn sky130_fd_pr__nfet_g5v0d10v5 w=30 nf=2 l={lcas}
+Xnc2 op bnc nn2 vn sky130_fd_pr__nfet_g5v0d10v5 w=30 nf=2 l={lcas}
+Xns1 nn1 bn vn vn sky130_fd_pr__nfet_g5v0d10v5 w=20 l=1
+Xns2 nn2 bn vn vn sky130_fd_pr__nfet_g5v0d10v5 w=20 l=1
+.ends ota_fc
+
+* Double cascode variant. Bench drives gp and gn from ideal bias offsets.
+.subckt ota_fc2 ip im op om bp bpc bn bnc gp gn tail vp vn params: win=20 lcas=0.5
+Xt nt tail vn vn sky130_fd_pr__nfet_g5v0d10v5 w=30 nf=2 l=1
+Xin1 np ip nt vn sky130_fd_pr__nfet_g5v0d10v5 w={win} nf=4 l=0.5
+Xin2 nm im nt vn sky130_fd_pr__nfet_g5v0d10v5 w={win} nf=4 l=0.5
+Xps1 np bp vp vp sky130_fd_pr__pfet_g5v0d10v5 w=100 nf=5 l=1
+Xps2 nm bp vp vp sky130_fd_pr__pfet_g5v0d10v5 w=100 nf=5 l=1
+Xpx1 om gp px1 vp sky130_fd_pr__pfet_g5v0d10v5 w=40 nf=4 l=0.50
+Xpc1 px1 bpc np vp sky130_fd_pr__pfet_g5v0d10v5 w=40 nf=4 l={lcas}
+Xpx2 op gp px2 vp sky130_fd_pr__pfet_g5v0d10v5 w=40 nf=4 l=0.50
+Xpc2 px2 bpc nm vp sky130_fd_pr__pfet_g5v0d10v5 w=40 nf=4 l={lcas}
+Xnx1 om gn nx1 vn sky130_fd_pr__nfet_g5v0d10v5 w=20 nf=2 l=0.50
+Xnc1 nx1 bnc nn1 vn sky130_fd_pr__nfet_g5v0d10v5 w=20 nf=2 l={lcas}
+Xnx2 op gn nx2 vn sky130_fd_pr__nfet_g5v0d10v5 w=20 nf=2 l=0.50
+Xnc2 nx2 bnc nn2 vn sky130_fd_pr__nfet_g5v0d10v5 w=20 nf=2 l={lcas}
+Xns1 nn1 bn vn vn sky130_fd_pr__nfet_g5v0d10v5 w=20 l=1
+Xns2 nn2 bn vn vn sky130_fd_pr__nfet_g5v0d10v5 w=20 l=1
+.ends ota_fc2
+
+* Two identical legs. Active phase switches the selected rail onto the filter.
+* Reset phases clamp the switch nodes to common mode. Inputs must be one-hot.
+.subckt rtz_leg high highb low lowb zero zerob vc out vp vn
+Xup vp n high highb vp vn tg33
+Xdn vn n low lowb vp vn tg33
+Xz vc n zero zerob vp vn tg33
+Xr1 n mid vn sky130_fd_pr__res_xhigh_po_1p41 l=5
+Xr2 mid out vn sky130_fd_pr__res_xhigh_po_1p41 l=5
+Xc1 mid vn sky130_fd_pr__cap_mim_m3_1 w=20 l=20
+Xc2 out vn sky130_fd_pr__cap_mim_m3_1 w=20 l=20
+.ends rtz_leg
+
+.subckt dac_rtz_diff_3v3 p pb n nb z zb vc op om vp vn
+Xpos p pb n nb z zb vc op vp vn rtz_leg
+Xneg n nb p pb z zb vc om vp vn rtz_leg
+.ends dac_rtz_diff_3v3
+
+* Dynamic comparator. clk low precharges both drain and latch nodes.
+* A cross-coupled NAND pair stores the decision during the next precharge.
+.subckt nand33 a b y vp vn
+Xp1 y a vp vp sky130_fd_pr__pfet_g5v0d10v5 w=3 l=0.5
+Xp2 y b vp vp sky130_fd_pr__pfet_g5v0d10v5 w=3 l=0.5
+Xn1 y a mid vn sky130_fd_pr__nfet_g5v0d10v5 w=3 l=0.5
+Xn2 mid b vn vn sky130_fd_pr__nfet_g5v0d10v5 w=3 l=0.5
+.ends nand33
+
+.subckt sense33 ip im clk q qb vp vn
+Xt tail clk vn vn sky130_fd_pr__nfet_g5v0d10v5 w=15 l=0.5
+Xi1 ap ip tail vn sky130_fd_pr__nfet_g5v0d10v5 w=10 l=0.5
+Xi2 am im tail vn sky130_fd_pr__nfet_g5v0d10v5 w=10 l=0.5
+Xl1 sp sm ap vn sky130_fd_pr__nfet_g5v0d10v5 w=5 l=0.5
+Xl2 sm sp am vn sky130_fd_pr__nfet_g5v0d10v5 w=5 l=0.5
+Xf1 sp sm vp vp sky130_fd_pr__pfet_g5v0d10v5 w=5 l=0.5
+Xf2 sm sp vp vp sky130_fd_pr__pfet_g5v0d10v5 w=5 l=0.5
+Xr1 sp clk vp vp sky130_fd_pr__pfet_g5v0d10v5 w=5 l=0.5
+Xr2 sm clk vp vp sky130_fd_pr__pfet_g5v0d10v5 w=5 l=0.5
+Xr3 ap clk vp vp sky130_fd_pr__pfet_g5v0d10v5 w=5 l=0.5
+Xr4 am clk vp vp sky130_fd_pr__pfet_g5v0d10v5 w=5 l=0.5
+Xs sp qb q vp vn nand33
+Xb sm q qb vp vn nand33
+.ends sense33
+
+* Phase output buffer. Delay chains inhibit the new phase until the old
+* phase has released. The active outputs are inversions of n1 and n2.
+.subckt phase_buf a y vp vn
+Xp y a vp vp sky130_fd_pr__pfet_g5v0d10v5 w=30 nf=2 l=0.5
+Xn y a vn vn sky130_fd_pr__nfet_g5v0d10v5 w=15 l=0.5
+.ends phase_buf
+
+* Two-phase clock generator, 160 MHz target with at least 500 ps dead time.
+.subckt nonov_clk_3v3 clk phi1 phi1b phi2 phi2b vp vn
+Xinv0 clk clkb vp vn inv33
+Xn1 clk fb2 n1 vp vn nand33
+Xd1a n1 d1a vp vn inv33
+Xd1b d1a d1b vp vn inv33
+Xd1c d1b d1c vp vn inv33
+Xd1d d1c d1d vp vn inv33
+Xd1e d1d d1e vp vn inv33
+Xd1f d1e d1f vp vn inv33
+Xd1g d1f d1g vp vn inv33
+Xd1h d1g d1h vp vn inv33
+Xd1i d1h d1i vp vn inv33
+Xd1j d1i fb1 vp vn inv33
+Xbuf1 n1 phi1 vp vn phase_buf
+Xbuf1b phi1 phi1b vp vn phase_buf
+Xn2 clkb fb1 n2 vp vn nand33
+Xd2a n2 d2a vp vn inv33
+Xd2b d2a d2b vp vn inv33
+Xd2c d2b d2c vp vn inv33
+Xd2d d2c d2d vp vn inv33
+Xd2e d2d d2e vp vn inv33
+Xd2f d2e d2f vp vn inv33
+Xd2g d2f d2g vp vn inv33
+Xd2h d2g d2h vp vn inv33
+Xd2i d2h d2i vp vn inv33
+Xd2j d2i fb2 vp vn inv33
+Xbuf2 n2 phi2 vp vn phase_buf
+Xbuf2b phi2 phi2b vp vn phase_buf
+.ends nonov_clk_3v3
+
+* Constant-Vgs bootstrapped sampling switch (3.3 V thick-oxide) for low-HD3 ADC input sampling.
+* Bulk of high-side PMOS devices tied to ctop for isolated wells. Verify startup and terminal stress separately.
+.subckt boot_sw33 in out clk clkb vp vn
+Xcboot ctop cbot sky130_fd_pr__cap_mim_m3_1 w=12 l=12
+* Precharge phase (clk=0, clkb=1): charge ctop->vp and cbot->vn, pull ngate->vn
+Xchg vp ngate ctop ctop sky130_fd_pr__pfet_g5v0d10v5 w=6 l=0.5
+Xdis cbot clkb vn vn sky130_fd_pr__nfet_g5v0d10v5 w=6 l=0.5
+Xoff ngate clkb vn vn sky130_fd_pr__nfet_g5v0d10v5 w=6 l=0.5
+* Sampling phase (clk=1, clkb=0): connect cbot->in, connect ctop->ngate (v(ngate) = v(in) + VDD)
+Xbot in ngate cbot vn sky130_fd_pr__nfet_g5v0d10v5 w=8 l=0.5
+Xpass ngate gpass ctop ctop sky130_fd_pr__pfet_g5v0d10v5 w=8 l=0.5
+Xgdn gpass clk vn vn sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5
+Xgup gpass ngate ctop ctop sky130_fd_pr__pfet_g5v0d10v5 w=4 l=0.5
+Xsw in ngate out vn sky130_fd_pr__nfet_g5v0d10v5 w=24 nf=2 l=0.5
+.ends boot_sw33
+
+* Switched-capacitor common-mode feedback (SC-CMFB) network for differential OTA.
+.subckt sc_cmfb33 op om vcm vbias_cm phi1 phi1b phi2 phi2b bn vp vn
+* Continuous averaging caps (Cavg) + switched refresh caps (Cref) holding (op+om)/2 = vcm.
+Xcavg1 op bn sky130_fd_pr__cap_mim_m3_1 w=8 l=8
+Xcavg2 om bn sky130_fd_pr__cap_mim_m3_1 w=8 l=8
+Xcref1 n1p n1m sky130_fd_pr__cap_mim_m3_1 w=4 l=4
+Xcref2 n2p n2m sky130_fd_pr__cap_mim_m3_1 w=4 l=4
+* Phase 1: precharge Cref between vcm and vbias_cm
+Xs1a n1p vcm phi1 phi1b vp vn tg33
+Xs1b n1m vbias_cm phi1 phi1b vp vn tg33
+Xs2a n2p vcm phi1 phi1b vp vn tg33
+Xs2b n2m vbias_cm phi1 phi1b vp vn tg33
+* Phase 2: connect Cref in parallel with Cavg (op->bn and om->bn)
+Xs1c n1p op phi2 phi2b vp vn tg33
+Xs1d n1m bn phi2 phi2b vp vn tg33
+Xs2c n2p om phi2 phi2b vp vn tg33
+Xs2d n2m bn phi2 phi2b vp vn tg33
+.ends sc_cmfb33

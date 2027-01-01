@@ -1,0 +1,47 @@
+** sch_path: /foss/designs/work/sd16_upgrade/build/xschem/ota_fc2.sch
+**.subckt ota_fc2 ip im op om bp bpc bn bnc gp gn tail vp vn
+*.iopin ip
+*.iopin im
+*.iopin op
+*.iopin om
+*.iopin bp
+*.iopin bpc
+*.iopin bn
+*.iopin bnc
+*.iopin gp
+*.iopin gn
+*.iopin tail
+*.iopin vp
+*.iopin vn
+XMt nt tail vn vn sky130_fd_pr__nfet_g5v0d10v5 L=1 W=30 nf=2 ad=4.35 as=8.7 pd=30.58 ps=61.16 nrd=0.00966666666666667
++ nrs=0.00966666666666667 sa=0 sb=0 sd=0 mult=1
+XMin1 np ip nt vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=4 ad=2.9 as=4.35 pd=21.16 ps=31.74 nrd=0.0145 nrs=0.0145 sa=0 sb=0
++ sd=0 mult=1
+XMin2 nm im nt vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=4 ad=2.9 as=4.35 pd=21.16 ps=31.74 nrd=0.0145 nrs=0.0145 sa=0 sb=0
++ sd=0 mult=1
+XMps1 np bp vp vp sky130_fd_pr__pfet_g5v0d10v5 L=1 W=100 nf=5 ad=17.4 as=17.4 pd=121.74 ps=121.74 nrd=0.0029 nrs=0.0029 sa=0 sb=0
++ sd=0 mult=1
+XMps2 nm bp vp vp sky130_fd_pr__pfet_g5v0d10v5 L=1 W=100 nf=5 ad=17.4 as=17.4 pd=121.74 ps=121.74 nrd=0.0029 nrs=0.0029 sa=0 sb=0
++ sd=0 mult=1
+XMpx1 om gp px1 vp sky130_fd_pr__pfet_g5v0d10v5 L=0.50 W=40 nf=4 ad=5.8 as=8.7 pd=41.16 ps=61.74 nrd=0.00725 nrs=0.00725 sa=0 sb=0
++ sd=0 mult=1
+XMpc1 px1 bpc np vp sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=40 nf=4 ad=5.8 as=8.7 pd=41.16 ps=61.74 nrd=0.00725 nrs=0.00725 sa=0 sb=0
++ sd=0 mult=1
+XMpx2 op gp px2 vp sky130_fd_pr__pfet_g5v0d10v5 L=0.50 W=40 nf=4 ad=5.8 as=8.7 pd=41.16 ps=61.74 nrd=0.00725 nrs=0.00725 sa=0 sb=0
++ sd=0 mult=1
+XMpc2 px2 bpc nm vp sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=40 nf=4 ad=5.8 as=8.7 pd=41.16 ps=61.74 nrd=0.00725 nrs=0.00725 sa=0 sb=0
++ sd=0 mult=1
+XMnx1 om gn nx1 vn sky130_fd_pr__nfet_g5v0d10v5 L=0.50 W=20 nf=2 ad=2.9 as=5.8 pd=20.58 ps=41.16 nrd=0.0145 nrs=0.0145 sa=0 sb=0
++ sd=0 mult=1
+XMnc1 nx1 bnc nn1 vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=2 ad=2.9 as=5.8 pd=20.58 ps=41.16 nrd=0.0145 nrs=0.0145 sa=0 sb=0
++ sd=0 mult=1
+XMnx2 op gn nx2 vn sky130_fd_pr__nfet_g5v0d10v5 L=0.50 W=20 nf=2 ad=2.9 as=5.8 pd=20.58 ps=41.16 nrd=0.0145 nrs=0.0145 sa=0 sb=0
++ sd=0 mult=1
+XMnc2 nx2 bnc nn2 vn sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=2 ad=2.9 as=5.8 pd=20.58 ps=41.16 nrd=0.0145 nrs=0.0145 sa=0 sb=0
++ sd=0 mult=1
+XMns1 nn1 bn vn vn sky130_fd_pr__nfet_g5v0d10v5 L=1 W=20 nf=1 ad=5.8 as=5.8 pd=40.58 ps=40.58 nrd=0.0145 nrs=0.0145 sa=0 sb=0 sd=0
++ mult=1
+XMns2 nn2 bn vn vn sky130_fd_pr__nfet_g5v0d10v5 L=1 W=20 nf=1 ad=5.8 as=5.8 pd=40.58 ps=40.58 nrd=0.0145 nrs=0.0145 sa=0 sb=0 sd=0
++ mult=1
+**.ends
+.end
