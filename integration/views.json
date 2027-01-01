@@ -1,0 +1,237 @@
+{
+  "input": "build/integration/sky130_sd16_pro.gds",
+  "sha256": "e721a4574348ec548506246e9985975f0e0d09d908d4fb98242bde45bdddeecd",
+  "run": "digital6",
+  "electrical_integration": true,
+  "views": {
+    "view_01_floorplan.png": {
+      "size_px": [
+        4867,
+        5774
+      ],
+      "cell": "sky130_sd16_pro",
+      "crop_um": "(14.1,-5.3;1264.875,1441.3)",
+      "pixel_pitch_um": 0.275,
+      "colors": [
+        "182032",
+        "813251",
+        "275862",
+        "a11753",
+        "ff9b6c",
+        "903577",
+        "b759ba",
+        "f23559",
+        "ff93bc",
+        "334cff",
+        "8ddcfb",
+        "2458e7",
+        "75a4ff",
+        "08b79c",
+        "57f2bc",
+        "ff8a28",
+        "ffad3b"
+      ]
+    },
+    "view_02_stack.png": {
+      "size_px": [
+        6941,
+        4550
+      ],
+      "cell": "sky130_sd16_pro",
+      "crop_um": "(14.1,-5.3;1264.875,1441.3)",
+      "pixel_pitch_um": 0.275,
+      "colors": [
+        "171c28",
+        "863c5d",
+        "275862",
+        "992041",
+        "eb8789",
+        "902b6b",
+        "c267ac",
+        "e82b4e",
+        "b557ac",
+        "3044e6",
+        "5369fa",
+        "355dfd",
+        "5781ff",
+        "06bd9b",
+        "3ef7b7",
+        "ff942f",
+        "ffb328"
+      ]
+    },
+    "view_03_digital.png": {
+      "size_px": [
+        4470,
+        4728
+      ],
+      "cell": "sd16_pro_dig_top",
+      "crop_um": "(0,0;563.975,574.695)",
+      "pixel_pitch_um": 0.135,
+      "colors": [
+        "151912",
+        "155b38",
+        "226251",
+        "702739",
+        "a73924",
+        "8f2935",
+        "e2ac52",
+        "f12726",
+        "ff9478",
+        "414fdd",
+        "8274ff",
+        "e32321",
+        "ffa521",
+        "08db54",
+        "92ef52",
+        "ef3535",
+        "ffbf3e"
+      ]
+    },
+    "view_04_analog.png": {
+      "size_px": [
+        2586,
+        6756
+      ],
+      "cell": "sd16_analog",
+      "crop_um": "(-0.9,4.7;530.9,1431.3)",
+      "pixel_pitch_um": 0.22,
+      "colors": [
+        "162439",
+        "984676",
+        "176557",
+        "ed6491",
+        "ffffff",
+        "d5e8ff",
+        "ffffff",
+        "ffd668",
+        "ffffff",
+        "45f1cf",
+        "ffffff",
+        "70e6ff",
+        "ffffff",
+        "ffa53d",
+        "ffffff",
+        "fff291",
+        "fff791"
+      ]
+    },
+    "04_analog_adc_layout_magic.png": {
+      "size_px": [
+        3132,
+        6220
+      ],
+      "cell": "sd16_analog",
+      "crop_um": "(15,450;498,1422)",
+      "pixel_pitch_um": 0.165,
+      "colors": [
+        "162439",
+        "984676",
+        "176557",
+        "ed6491",
+        "ffffff",
+        "d5e8ff",
+        "ffffff",
+        "ffd668",
+        "ffffff",
+        "45f1cf",
+        "ffffff",
+        "70e6ff",
+        "ffffff",
+        "ffa53d",
+        "ffffff",
+        "fff291",
+        "fff791"
+      ]
+    }
+  },
+  "layers": [
+    [
+      64,
+      20
+    ],
+    [
+      65,
+      20
+    ],
+    [
+      65,
+      44
+    ],
+    [
+      66,
+      20
+    ],
+    [
+      66,
+      44
+    ],
+    [
+      67,
+      20
+    ],
+    [
+      67,
+      44
+    ],
+    [
+      68,
+      20
+    ],
+    [
+      68,
+      44
+    ],
+    [
+      69,
+      20
+    ],
+    [
+      69,
+      44
+    ],
+    [
+      70,
+      20
+    ],
+    [
+      70,
+      44
+    ],
+    [
+      71,
+      20
+    ],
+    [
+      71,
+      44
+    ],
+    [
+      72,
+      20
+    ],
+    [
+      89,
+      44
+    ]
+  ],
+  "stack_display_heights_px": [
+    0,
+    5,
+    5,
+    10,
+    15,
+    20,
+    25,
+    35,
+    45,
+    60,
+    75,
+    95,
+    115,
+    140,
+    165,
+    200,
+    130
+  ]
+}

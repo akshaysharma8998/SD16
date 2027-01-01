@@ -1,0 +1,329 @@
+
+Cell sd16_pro_dig_top (0) disconnected node: VGND
+Cell sd16_pro_dig_top (0) disconnected node: VPWR
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[0]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[10]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[11]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[12]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[13]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[14]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[15]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[1]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[2]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[3]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[4]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[5]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[6]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[7]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[8]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_out[9]
+Cell sd16_pro_dig_top (0) disconnected node: adc_pcm_valid
+Cell sd16_pro_dig_top (0) disconnected node: adc_sym_in[0]
+Cell sd16_pro_dig_top (0) disconnected node: adc_sym_in[1]
+Cell sd16_pro_dig_top (0) disconnected node: clk
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[0]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[10]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[11]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[12]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[13]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[14]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[15]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[1]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[2]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[3]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[4]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[5]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[6]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[7]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[8]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_in[9]
+Cell sd16_pro_dig_top (0) disconnected node: dac_pcm_valid
+Cell sd16_pro_dig_top (0) disconnected node: dac_sym_out[0]
+Cell sd16_pro_dig_top (0) disconnected node: dac_sym_out[1]
+Cell sd16_pro_dig_top (0) disconnected node: dac_sym_valid
+Cell sd16_pro_dig_top (0) disconnected node: pd_adc
+Cell sd16_pro_dig_top (0) disconnected node: pd_dac
+Cell sd16_pro_dig_top (0) disconnected node: rst_n
+Cell sd16_pro_dig_top (0) disconnected node: rtz_en
+Cell sd16_pro_dig_top (0) disconnected node: spi_cs_n
+Cell sd16_pro_dig_top (0) disconnected node: spi_miso
+Cell sd16_pro_dig_top (0) disconnected node: spi_miso_oe
+Cell sd16_pro_dig_top (0) disconnected node: spi_mosi
+Cell sd16_pro_dig_top (0) disconnected node: spi_sclk
+Cell sd16_pro_dig_top (1) disconnected node: VGND
+Cell sd16_pro_dig_top (1) disconnected node: VPWR
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[0]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[10]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[11]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[12]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[13]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[14]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[15]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[1]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[2]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[3]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[4]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[5]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[6]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[7]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[8]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_out[9]
+Cell sd16_pro_dig_top (1) disconnected node: adc_pcm_valid
+Cell sd16_pro_dig_top (1) disconnected node: adc_sym_in[0]
+Cell sd16_pro_dig_top (1) disconnected node: adc_sym_in[1]
+Cell sd16_pro_dig_top (1) disconnected node: clk
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[0]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[10]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[11]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[12]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[13]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[14]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[15]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[1]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[2]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[3]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[4]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[5]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[6]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[7]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[8]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_in[9]
+Cell sd16_pro_dig_top (1) disconnected node: dac_pcm_valid
+Cell sd16_pro_dig_top (1) disconnected node: dac_sym_out[0]
+Cell sd16_pro_dig_top (1) disconnected node: dac_sym_out[1]
+Cell sd16_pro_dig_top (1) disconnected node: dac_sym_valid
+Cell sd16_pro_dig_top (1) disconnected node: pd_adc
+Cell sd16_pro_dig_top (1) disconnected node: pd_dac
+Cell sd16_pro_dig_top (1) disconnected node: rst_n
+Cell sd16_pro_dig_top (1) disconnected node: rtz_en
+Cell sd16_pro_dig_top (1) disconnected node: spi_cs_n
+Cell sd16_pro_dig_top (1) disconnected node: spi_miso
+Cell sd16_pro_dig_top (1) disconnected node: spi_miso_oe
+Cell sd16_pro_dig_top (1) disconnected node: spi_mosi
+Cell sd16_pro_dig_top (1) disconnected node: spi_sclk
+
+Subcircuit pins:
+Circuit 1: sd16_pro_dig_top                |Circuit 2: sd16_pro_dig_top                
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+adc_pcm_out[0]                             |adc_pcm_out[0]                             
+adc_pcm_out[10]                            |adc_pcm_out[10]                            
+adc_pcm_out[11]                            |adc_pcm_out[11]                            
+adc_pcm_out[12]                            |adc_pcm_out[12]                            
+adc_pcm_out[13]                            |adc_pcm_out[13]                            
+adc_pcm_out[14]                            |adc_pcm_out[14]                            
+adc_pcm_out[15]                            |adc_pcm_out[15]                            
+adc_pcm_out[1]                             |adc_pcm_out[1]                             
+adc_pcm_out[2]                             |adc_pcm_out[2]                             
+adc_pcm_out[3]                             |adc_pcm_out[3]                             
+adc_pcm_out[4]                             |adc_pcm_out[4]                             
+adc_pcm_out[5]                             |adc_pcm_out[5]                             
+adc_pcm_out[6]                             |adc_pcm_out[6]                             
+adc_pcm_out[7]                             |adc_pcm_out[7]                             
+adc_pcm_out[8]                             |adc_pcm_out[8]                             
+adc_pcm_out[9]                             |adc_pcm_out[9]                             
+adc_pcm_valid                              |adc_pcm_valid                              
+adc_sym_in[0]                              |adc_sym_in[0]                              
+adc_sym_in[1]                              |adc_sym_in[1]                              
+clk                                        |clk                                        
+dac_pcm_in[0]                              |dac_pcm_in[0]                              
+dac_pcm_in[10]                             |dac_pcm_in[10]                             
+dac_pcm_in[11]                             |dac_pcm_in[11]                             
+dac_pcm_in[12]                             |dac_pcm_in[12]                             
+dac_pcm_in[13]                             |dac_pcm_in[13]                             
+dac_pcm_in[14]                             |dac_pcm_in[14]                             
+dac_pcm_in[15]                             |dac_pcm_in[15]                             
+dac_pcm_in[1]                              |dac_pcm_in[1]                              
+dac_pcm_in[2]                              |dac_pcm_in[2]                              
+dac_pcm_in[3]                              |dac_pcm_in[3]                              
+dac_pcm_in[4]                              |dac_pcm_in[4]                              
+dac_pcm_in[5]                              |dac_pcm_in[5]                              
+dac_pcm_in[6]                              |dac_pcm_in[6]                              
+dac_pcm_in[7]                              |dac_pcm_in[7]                              
+dac_pcm_in[8]                              |dac_pcm_in[8]                              
+dac_pcm_in[9]                              |dac_pcm_in[9]                              
+dac_pcm_valid                              |dac_pcm_valid                              
+dac_sym_out[0]                             |dac_sym_out[0]                             
+dac_sym_out[1]                             |dac_sym_out[1]                             
+dac_sym_valid                              |dac_sym_valid                              
+pd_adc                                     |pd_adc                                     
+pd_dac                                     |pd_dac                                     
+rst_n                                      |rst_n                                      
+rtz_en                                     |rtz_en                                     
+spi_cs_n                                   |spi_cs_n                                   
+spi_miso                                   |spi_miso                                   
+spi_miso_oe                                |spi_miso_oe                                
+spi_mosi                                   |spi_mosi                                   
+spi_sclk                                   |spi_sclk                                   
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sd16_pro_dig_top and sd16_pro_dig_top are equivalent.
+
+Cell sd16_analog (0) disconnected node: clk
+Cell sd16_analog (0) disconnected node: rst_n
+Cell sd16_analog (0) disconnected node: pd_adc
+Cell sd16_analog (0) disconnected node: pd_dac
+Cell sd16_analog (0) disconnected node: rtz_en
+Cell sd16_analog (0) disconnected node: d0
+Cell sd16_analog (0) disconnected node: d1
+Cell sd16_analog (0) disconnected node: valid
+Cell sd16_analog (0) disconnected node: s0
+Cell sd16_analog (0) disconnected node: s1
+Cell sd16_analog (0) disconnected node: vd
+Cell sd16_analog (0) disconnected node: vinp
+Cell sd16_analog (0) disconnected node: vinn
+Cell sd16_analog (0) disconnected node: refp
+Cell sd16_analog (0) disconnected node: refm
+Cell sd16_analog (0) disconnected node: vc
+Cell sd16_analog (0) disconnected node: bp
+Cell sd16_analog (0) disconnected node: bpc
+Cell sd16_analog (0) disconnected node: bnc
+Cell sd16_analog (0) disconnected node: gp
+Cell sd16_analog (0) disconnected node: gn
+Cell sd16_analog (0) disconnected node: tail
+Cell sd16_analog (0) disconnected node: bcm
+Cell sd16_analog (0) disconnected node: op
+Cell sd16_analog (0) disconnected node: om
+Cell sd16_analog (0) disconnected node: vp
+Cell sd16_analog (0) disconnected node: vn
+Cell sd16_analog (1) disconnected node: clk
+Cell sd16_analog (1) disconnected node: rst_n
+Cell sd16_analog (1) disconnected node: pd_adc
+Cell sd16_analog (1) disconnected node: pd_dac
+Cell sd16_analog (1) disconnected node: rtz_en
+Cell sd16_analog (1) disconnected node: d0
+Cell sd16_analog (1) disconnected node: d1
+Cell sd16_analog (1) disconnected node: valid
+Cell sd16_analog (1) disconnected node: s0
+Cell sd16_analog (1) disconnected node: s1
+Cell sd16_analog (1) disconnected node: vd
+Cell sd16_analog (1) disconnected node: vinp
+Cell sd16_analog (1) disconnected node: vinn
+Cell sd16_analog (1) disconnected node: refp
+Cell sd16_analog (1) disconnected node: refm
+Cell sd16_analog (1) disconnected node: vc
+Cell sd16_analog (1) disconnected node: bp
+Cell sd16_analog (1) disconnected node: bpc
+Cell sd16_analog (1) disconnected node: bnc
+Cell sd16_analog (1) disconnected node: gp
+Cell sd16_analog (1) disconnected node: gn
+Cell sd16_analog (1) disconnected node: tail
+Cell sd16_analog (1) disconnected node: bcm
+Cell sd16_analog (1) disconnected node: op
+Cell sd16_analog (1) disconnected node: om
+Cell sd16_analog (1) disconnected node: vp
+Cell sd16_analog (1) disconnected node: vn
+
+Subcircuit pins:
+Circuit 1: sd16_analog                     |Circuit 2: sd16_analog                     
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+rst_n                                      |rst_n                                      
+pd_adc                                     |pd_adc                                     
+pd_dac                                     |pd_dac                                     
+rtz_en                                     |rtz_en                                     
+d0                                         |d0                                         
+d1                                         |d1                                         
+valid                                      |valid                                      
+s0                                         |s0                                         
+s1                                         |s1                                         
+vd                                         |vd                                         
+vinp                                       |vinp                                       
+vinn                                       |vinn                                       
+refp                                       |refp                                       
+refm                                       |refm                                       
+vc                                         |vc                                         
+bp                                         |bp                                         
+bpc                                        |bpc                                        
+bnc                                        |bnc                                        
+gp                                         |gp                                         
+gn                                         |gn                                         
+tail                                       |tail                                       
+bcm                                        |bcm                                        
+op                                         |op                                         
+om                                         |om                                         
+vp                                         |vp                                         
+vn                                         |vn                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sd16_analog and sd16_analog are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_sd16_pro                 |Circuit 2: sky130_sd16_pro                 
+-------------------------------------------|-------------------------------------------
+sd16_pro_dig_top (1)                       |sd16_pro_dig_top (1)                       
+sd16_analog (1)                            |sd16_analog (1)                            
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 67                         |Number of nets: 67                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_sd16_pro                 |Circuit 2: sky130_sd16_pro                 
+-------------------------------------------|-------------------------------------------
+vccd                                       |vccd                                       
+clk                                        |clk                                        
+rst_n                                      |rst_n                                      
+vssd                                       |vssd                                       
+adc_pcm_out[0]                             |adc_pcm_out[0]                             
+adc_pcm_out[10]                            |adc_pcm_out[10]                            
+adc_pcm_out[11]                            |adc_pcm_out[11]                            
+adc_pcm_out[12]                            |adc_pcm_out[12]                            
+adc_pcm_out[13]                            |adc_pcm_out[13]                            
+adc_pcm_out[14]                            |adc_pcm_out[14]                            
+adc_pcm_out[15]                            |adc_pcm_out[15]                            
+adc_pcm_out[1]                             |adc_pcm_out[1]                             
+adc_pcm_out[2]                             |adc_pcm_out[2]                             
+adc_pcm_out[3]                             |adc_pcm_out[3]                             
+adc_pcm_out[4]                             |adc_pcm_out[4]                             
+adc_pcm_out[5]                             |adc_pcm_out[5]                             
+adc_pcm_out[6]                             |adc_pcm_out[6]                             
+adc_pcm_out[7]                             |adc_pcm_out[7]                             
+adc_pcm_out[8]                             |adc_pcm_out[8]                             
+adc_pcm_out[9]                             |adc_pcm_out[9]                             
+adc_pcm_valid                              |adc_pcm_valid                              
+dac_pcm_in[0]                              |dac_pcm_in[0]                              
+dac_pcm_in[10]                             |dac_pcm_in[10]                             
+dac_pcm_in[11]                             |dac_pcm_in[11]                             
+dac_pcm_in[12]                             |dac_pcm_in[12]                             
+dac_pcm_in[13]                             |dac_pcm_in[13]                             
+dac_pcm_in[14]                             |dac_pcm_in[14]                             
+dac_pcm_in[15]                             |dac_pcm_in[15]                             
+dac_pcm_in[1]                              |dac_pcm_in[1]                              
+dac_pcm_in[2]                              |dac_pcm_in[2]                              
+dac_pcm_in[3]                              |dac_pcm_in[3]                              
+dac_pcm_in[4]                              |dac_pcm_in[4]                              
+dac_pcm_in[5]                              |dac_pcm_in[5]                              
+dac_pcm_in[6]                              |dac_pcm_in[6]                              
+dac_pcm_in[7]                              |dac_pcm_in[7]                              
+dac_pcm_in[8]                              |dac_pcm_in[8]                              
+dac_pcm_in[9]                              |dac_pcm_in[9]                              
+dac_pcm_valid                              |dac_pcm_valid                              
+spi_cs_n                                   |spi_cs_n                                   
+spi_miso                                   |spi_miso                                   
+spi_miso_oe                                |spi_miso_oe                                
+spi_mosi                                   |spi_mosi                                   
+spi_sclk                                   |spi_sclk                                   
+vinp                                       |vinp                                       
+vinn                                       |vinn                                       
+refp                                       |refp                                       
+refm                                       |refm                                       
+vc                                         |vc                                         
+bp                                         |bp                                         
+bpc                                        |bpc                                        
+bnc                                        |bnc                                        
+gp                                         |gp                                         
+gn                                         |gn                                         
+tail                                       |tail                                       
+bcm                                        |bcm                                        
+op                                         |op                                         
+om                                         |om                                         
+vdda                                       |vdda                                       
+vssa                                       |vssa                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_sd16_pro and sky130_sd16_pro are equivalent.
+
+Final result: Circuits match uniquely.
+.

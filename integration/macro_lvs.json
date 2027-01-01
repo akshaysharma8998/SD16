@@ -1,0 +1,221 @@
+{
+  "scope": "Macro interconnect only. Digital core and analog island treated as black boxes.",
+  "contacts": 151,
+  "nets": {
+    "vssd": [
+      "sd16_pro_dig_top.VGND"
+    ],
+    "vccd": [
+      "sd16_pro_dig_top.VPWR",
+      "sd16_analog.vd"
+    ],
+    "adc_pcm_out[0]": [
+      "sd16_pro_dig_top.adc_pcm_out[0]"
+    ],
+    "adc_pcm_out[10]": [
+      "sd16_pro_dig_top.adc_pcm_out[10]"
+    ],
+    "adc_pcm_out[11]": [
+      "sd16_pro_dig_top.adc_pcm_out[11]"
+    ],
+    "adc_pcm_out[12]": [
+      "sd16_pro_dig_top.adc_pcm_out[12]"
+    ],
+    "adc_pcm_out[13]": [
+      "sd16_pro_dig_top.adc_pcm_out[13]"
+    ],
+    "adc_pcm_out[14]": [
+      "sd16_pro_dig_top.adc_pcm_out[14]"
+    ],
+    "adc_pcm_out[15]": [
+      "sd16_pro_dig_top.adc_pcm_out[15]"
+    ],
+    "adc_pcm_out[1]": [
+      "sd16_pro_dig_top.adc_pcm_out[1]"
+    ],
+    "adc_pcm_out[2]": [
+      "sd16_pro_dig_top.adc_pcm_out[2]"
+    ],
+    "adc_pcm_out[3]": [
+      "sd16_pro_dig_top.adc_pcm_out[3]"
+    ],
+    "adc_pcm_out[4]": [
+      "sd16_pro_dig_top.adc_pcm_out[4]"
+    ],
+    "adc_pcm_out[5]": [
+      "sd16_pro_dig_top.adc_pcm_out[5]"
+    ],
+    "adc_pcm_out[6]": [
+      "sd16_pro_dig_top.adc_pcm_out[6]"
+    ],
+    "adc_pcm_out[7]": [
+      "sd16_pro_dig_top.adc_pcm_out[7]"
+    ],
+    "adc_pcm_out[8]": [
+      "sd16_pro_dig_top.adc_pcm_out[8]"
+    ],
+    "adc_pcm_out[9]": [
+      "sd16_pro_dig_top.adc_pcm_out[9]"
+    ],
+    "adc_pcm_valid": [
+      "sd16_pro_dig_top.adc_pcm_valid"
+    ],
+    "internal_59": [
+      "sd16_pro_dig_top.adc_sym_in[0]",
+      "sd16_analog.s0"
+    ],
+    "internal_60": [
+      "sd16_pro_dig_top.adc_sym_in[1]",
+      "sd16_analog.s1"
+    ],
+    "clk": [
+      "sd16_pro_dig_top.clk",
+      "sd16_analog.clk"
+    ],
+    "dac_pcm_in[0]": [
+      "sd16_pro_dig_top.dac_pcm_in[0]"
+    ],
+    "dac_pcm_in[10]": [
+      "sd16_pro_dig_top.dac_pcm_in[10]"
+    ],
+    "dac_pcm_in[11]": [
+      "sd16_pro_dig_top.dac_pcm_in[11]"
+    ],
+    "dac_pcm_in[12]": [
+      "sd16_pro_dig_top.dac_pcm_in[12]"
+    ],
+    "dac_pcm_in[13]": [
+      "sd16_pro_dig_top.dac_pcm_in[13]"
+    ],
+    "dac_pcm_in[14]": [
+      "sd16_pro_dig_top.dac_pcm_in[14]"
+    ],
+    "dac_pcm_in[15]": [
+      "sd16_pro_dig_top.dac_pcm_in[15]"
+    ],
+    "dac_pcm_in[1]": [
+      "sd16_pro_dig_top.dac_pcm_in[1]"
+    ],
+    "dac_pcm_in[2]": [
+      "sd16_pro_dig_top.dac_pcm_in[2]"
+    ],
+    "dac_pcm_in[3]": [
+      "sd16_pro_dig_top.dac_pcm_in[3]"
+    ],
+    "dac_pcm_in[4]": [
+      "sd16_pro_dig_top.dac_pcm_in[4]"
+    ],
+    "dac_pcm_in[5]": [
+      "sd16_pro_dig_top.dac_pcm_in[5]"
+    ],
+    "dac_pcm_in[6]": [
+      "sd16_pro_dig_top.dac_pcm_in[6]"
+    ],
+    "dac_pcm_in[7]": [
+      "sd16_pro_dig_top.dac_pcm_in[7]"
+    ],
+    "dac_pcm_in[8]": [
+      "sd16_pro_dig_top.dac_pcm_in[8]"
+    ],
+    "dac_pcm_in[9]": [
+      "sd16_pro_dig_top.dac_pcm_in[9]"
+    ],
+    "dac_pcm_valid": [
+      "sd16_pro_dig_top.dac_pcm_valid"
+    ],
+    "internal_61": [
+      "sd16_pro_dig_top.dac_sym_out[0]",
+      "sd16_analog.d0"
+    ],
+    "internal_62": [
+      "sd16_pro_dig_top.dac_sym_out[1]",
+      "sd16_analog.d1"
+    ],
+    "internal_63": [
+      "sd16_pro_dig_top.dac_sym_valid",
+      "sd16_analog.valid"
+    ],
+    "internal_64": [
+      "sd16_pro_dig_top.pd_adc",
+      "sd16_analog.pd_adc"
+    ],
+    "internal_65": [
+      "sd16_pro_dig_top.pd_dac",
+      "sd16_analog.pd_dac"
+    ],
+    "rst_n": [
+      "sd16_pro_dig_top.rst_n",
+      "sd16_analog.rst_n"
+    ],
+    "internal_66": [
+      "sd16_pro_dig_top.rtz_en",
+      "sd16_analog.rtz_en"
+    ],
+    "spi_cs_n": [
+      "sd16_pro_dig_top.spi_cs_n"
+    ],
+    "spi_miso": [
+      "sd16_pro_dig_top.spi_miso"
+    ],
+    "spi_miso_oe": [
+      "sd16_pro_dig_top.spi_miso_oe"
+    ],
+    "spi_mosi": [
+      "sd16_pro_dig_top.spi_mosi"
+    ],
+    "spi_sclk": [
+      "sd16_pro_dig_top.spi_sclk"
+    ],
+    "vinp": [
+      "sd16_analog.vinp"
+    ],
+    "vinn": [
+      "sd16_analog.vinn"
+    ],
+    "refp": [
+      "sd16_analog.refp"
+    ],
+    "refm": [
+      "sd16_analog.refm"
+    ],
+    "vc": [
+      "sd16_analog.vc"
+    ],
+    "bp": [
+      "sd16_analog.bp"
+    ],
+    "bpc": [
+      "sd16_analog.bpc"
+    ],
+    "bnc": [
+      "sd16_analog.bnc"
+    ],
+    "gp": [
+      "sd16_analog.gp"
+    ],
+    "gn": [
+      "sd16_analog.gn"
+    ],
+    "tail": [
+      "sd16_analog.tail"
+    ],
+    "bcm": [
+      "sd16_analog.bcm"
+    ],
+    "op": [
+      "sd16_analog.op"
+    ],
+    "om": [
+      "sd16_analog.om"
+    ],
+    "vdda": [
+      "sd16_analog.vp"
+    ],
+    "vssa": [
+      "sd16_analog.vn"
+    ]
+  },
+  "passed": true,
+  "gds_sha256": "e721a4574348ec548506246e9985975f0e0d09d908d4fb98242bde45bdddeecd",
+  "schematic_sha256": "c721c53e43aef02d25f4acb0ff2e4e7e51335ebb0c4bf5a3837a3098b01414c2"
+}

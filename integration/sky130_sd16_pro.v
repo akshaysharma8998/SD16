@@ -1,0 +1,33 @@
+// Port declaration only. No simulation behavior.
+(* blackbox *) module sky130_sd16_pro(
+    inout wire vssd,
+    inout wire vccd,
+    output wire [15:0] adc_pcm_out,
+    output wire adc_pcm_valid,
+    input wire clk,
+    input wire [15:0] dac_pcm_in,
+    input wire dac_pcm_valid,
+    input wire rst_n,
+    input wire spi_cs_n,
+    output wire spi_miso,
+    output wire spi_miso_oe,
+    input wire spi_mosi,
+    input wire spi_sclk,
+    inout wire vdda,
+    inout wire vssa,
+    input wire refp,
+    input wire refm,
+    input wire vc,
+    input wire bp,
+    input wire bpc,
+    input wire bnc,
+    input wire gp,
+    input wire gn,
+    input wire tail,
+    input wire bcm,
+    output wire op,
+    output wire om,
+    input wire vinp,
+    input wire vinn
+);
+endmodule
